@@ -1,0 +1,463 @@
+driver_id,constructor_id,circuit,race_name,race_date,round,pred_position,podium_prob,elo,rolling_pts,rain_prob,sprint,est_temp,est_wind,is_wet_race
+albon,williams,albert_park,Australian GP,2026-03-08,1,13.458135,0.01179530680791202,1580.0,0.0,0.25,False,22,12,0
+alonso,aston_martin,albert_park,Australian GP,2026-03-08,1,8.598284,0.11278911409921416,1700.0,1.4,0.25,False,22,12,0
+antonelli,mercedes,albert_park,Australian GP,2026-03-08,1,9.9813595,0.15152670312733224,1640.0,10.2,0.25,False,22,12,0
+bearman,haas,albert_park,Australian GP,2026-03-08,1,11.251415,0.02375739852035524,1500.0,4.6,0.25,False,22,12,0
+bortoleto,audi,albert_park,Australian GP,2026-03-08,1,10.938739,0.0917002559124404,1460.0,0.2,0.25,False,22,12,0
+bottas,cadillac,albert_park,Australian GP,2026-03-08,1,11.016532,0.041113080052691174,1480.0,0.0,0.25,False,22,12,0
+colapinto,alpine,albert_park,Australian GP,2026-03-08,1,14.551323,0.006266225433041364,1470.0,0.0,0.25,False,22,12,0
+gasly,alpine,albert_park,Australian GP,2026-03-08,1,14.743868,0.004340716649244722,1490.0,0.2,0.25,False,22,12,0
+hadjar,red_bull,albert_park,Australian GP,2026-03-08,1,9.06944,0.04679184886877901,1510.0,2.4,0.25,False,22,12,0
+hamilton,ferrari,albert_park,Australian GP,2026-03-08,1,12.952376,0.013765867965578474,1780.0,4.0,0.25,False,22,12,0
+hulkenberg,audi,albert_park,Australian GP,2026-03-08,1,14.187294,0.004923951927798411,1530.0,2.4,0.25,False,22,12,0
+lawson,racing_bulls,albert_park,Australian GP,2026-03-08,1,12.35611,0.012316146998968679,1560.0,1.6,0.25,False,22,12,0
+leclerc,ferrari,albert_park,Australian GP,2026-03-08,1,7.8649764,0.48883269378957406,1800.0,9.8,0.25,False,22,12,0
+max_verstappen,red_bull,albert_park,Australian GP,2026-03-08,1,5.407521,0.9226837768810348,1950.0,21.0,0.25,False,22,12,0
+norris,mclaren,albert_park,Australian GP,2026-03-08,1,3.273785,0.9080472363207618,1820.0,16.0,0.25,False,22,12,0
+ocon,haas,albert_park,Australian GP,2026-03-08,1,10.850028,0.04339993658430228,1520.0,0.8,0.25,False,22,12,0
+perez,cadillac,albert_park,Australian GP,2026-03-08,1,12.714426,0.03218759116080872,1460.0,1.4,0.25,False,22,12,0
+piastri,mclaren,albert_park,Australian GP,2026-03-08,1,4.3163166,0.8772929574549615,1780.0,9.6,0.25,False,22,12,0
+russell,mercedes,albert_park,Australian GP,2026-03-08,1,3.3862643,0.7262039752415387,1760.0,10.4,0.25,False,22,12,0
+sainz,williams,albert_park,Australian GP,2026-03-08,1,9.782418,0.0884266201294228,1660.0,5.0,0.25,False,22,12,0
+stroll,aston_martin,albert_park,Australian GP,2026-03-08,1,13.544602,0.0014528815616353039,1380.0,0.0,0.25,False,22,12,0
+lindblad,racing_bulls,albert_park,Australian GP,2026-03-08,1,11.926082,0.13060086551694206,1390.0,11.200000000000001,0.25,False,22,12,0
+albon,williams,shanghai,Chinese GP,2026-03-15,2,13.328568,0.012783818636024947,1580.0,0.0,0.15,True,18,14,0
+alonso,aston_martin,shanghai,Chinese GP,2026-03-15,2,9.162927,0.10835500283646515,1700.0,1.4,0.15,True,18,14,0
+antonelli,mercedes,shanghai,Chinese GP,2026-03-15,2,9.331169,0.19448351196581262,1640.0,10.2,0.15,True,18,14,0
+bearman,haas,shanghai,Chinese GP,2026-03-15,2,11.54667,0.02492412011104848,1500.0,4.6,0.15,True,18,14,0
+bortoleto,audi,shanghai,Chinese GP,2026-03-15,2,11.877879,0.0660582783859834,1460.0,0.2,0.15,True,18,14,0
+bottas,cadillac,shanghai,Chinese GP,2026-03-15,2,12.354528,0.035033829354142954,1480.0,0.0,0.15,True,18,14,0
+colapinto,alpine,shanghai,Chinese GP,2026-03-15,2,14.70473,0.0064982933399099175,1470.0,0.0,0.15,True,18,14,0
+gasly,alpine,shanghai,Chinese GP,2026-03-15,2,14.980018,0.005348038122195532,1490.0,0.2,0.15,True,18,14,0
+hadjar,red_bull,shanghai,Chinese GP,2026-03-15,2,9.8835125,0.04004399348507228,1510.0,2.4,0.15,True,18,14,0
+hamilton,ferrari,shanghai,Chinese GP,2026-03-15,2,12.506632,0.016557344004541674,1780.0,4.0,0.15,True,18,14,0
+hulkenberg,audi,shanghai,Chinese GP,2026-03-15,2,14.129853,0.006168484196388744,1530.0,2.4,0.15,True,18,14,0
+lawson,racing_bulls,shanghai,Chinese GP,2026-03-15,2,12.266493,0.0136333788815061,1560.0,1.6,0.15,True,18,14,0
+leclerc,ferrari,shanghai,Chinese GP,2026-03-15,2,7.423751,0.5055154513748592,1800.0,9.8,0.15,True,18,14,0
+max_verstappen,red_bull,shanghai,Chinese GP,2026-03-15,2,5.777615,0.8974671836401662,1950.0,21.0,0.15,True,18,14,0
+norris,mclaren,shanghai,Chinese GP,2026-03-15,2,2.596822,0.9190679403759154,1820.0,16.0,0.15,True,18,14,0
+ocon,haas,shanghai,Chinese GP,2026-03-15,2,11.847605,0.03125378206670848,1520.0,0.8,0.15,True,18,14,0
+perez,cadillac,shanghai,Chinese GP,2026-03-15,2,13.183217,0.02860686429502254,1460.0,1.4,0.15,True,18,14,0
+piastri,mclaren,shanghai,Chinese GP,2026-03-15,2,4.2202296,0.8932218566073424,1780.0,9.6,0.15,True,18,14,0
+russell,mercedes,shanghai,Chinese GP,2026-03-15,2,2.472385,0.7814831736130551,1760.0,10.4,0.15,True,18,14,0
+sainz,williams,shanghai,Chinese GP,2026-03-15,2,9.741421,0.09624870102481523,1660.0,5.0,0.15,True,18,14,0
+stroll,aston_martin,shanghai,Chinese GP,2026-03-15,2,13.648115,0.0016268542048905573,1380.0,0.0,0.15,True,18,14,0
+lindblad,racing_bulls,shanghai,Chinese GP,2026-03-15,2,11.848906,0.14320634995789636,1390.0,11.200000000000001,0.15,True,18,14,0
+albon,williams,suzuka,Japanese GP,2026-03-29,3,14.516661,0.00952097280604542,1580.0,0.0,0.2,False,16,10,0
+alonso,aston_martin,suzuka,Japanese GP,2026-03-29,3,8.784692,0.08072232338423453,1700.0,1.4,0.2,False,16,10,0
+antonelli,mercedes,suzuka,Japanese GP,2026-03-29,3,9.526926,0.18560285473562355,1640.0,10.2,0.2,False,16,10,0
+bearman,haas,suzuka,Japanese GP,2026-03-29,3,11.623703,0.020838072568209413,1500.0,4.6,0.2,False,16,10,0
+bortoleto,audi,suzuka,Japanese GP,2026-03-29,3,11.395468,0.09963100457835193,1460.0,0.2,0.2,False,16,10,0
+bottas,cadillac,suzuka,Japanese GP,2026-03-29,3,12.867664,0.03696553576482314,1480.0,0.0,0.2,False,16,10,0
+colapinto,alpine,suzuka,Japanese GP,2026-03-29,3,14.829338,0.007146923841473072,1470.0,0.0,0.2,False,16,10,0
+gasly,alpine,suzuka,Japanese GP,2026-03-29,3,15.53915,0.00517066167599002,1490.0,0.2,0.2,False,16,10,0
+hadjar,red_bull,suzuka,Japanese GP,2026-03-29,3,9.661045,0.03777348167892368,1510.0,2.4,0.2,False,16,10,0
+hamilton,ferrari,suzuka,Japanese GP,2026-03-29,3,12.325946,0.015217201010717399,1780.0,4.0,0.2,False,16,10,0
+hulkenberg,audi,suzuka,Japanese GP,2026-03-29,3,13.8574295,0.004384938134893848,1530.0,2.4,0.2,False,16,10,0
+lawson,racing_bulls,suzuka,Japanese GP,2026-03-29,3,11.942405,0.01225743090115067,1560.0,1.6,0.2,False,16,10,0
+leclerc,ferrari,suzuka,Japanese GP,2026-03-29,3,7.248353,0.5309775445062676,1800.0,9.8,0.2,False,16,10,0
+max_verstappen,red_bull,suzuka,Japanese GP,2026-03-29,3,4.9102917,0.9296751930667453,1950.0,21.0,0.2,False,16,10,0
+norris,mclaren,suzuka,Japanese GP,2026-03-29,3,2.4062057,0.8992382907971124,1820.0,16.0,0.2,False,16,10,0
+ocon,haas,suzuka,Japanese GP,2026-03-29,3,11.681383,0.03389543861647057,1520.0,0.8,0.2,False,16,10,0
+perez,cadillac,suzuka,Japanese GP,2026-03-29,3,13.84314,0.028722924393991166,1460.0,1.4,0.2,False,16,10,0
+piastri,mclaren,suzuka,Japanese GP,2026-03-29,3,3.4785128,0.8721229514693831,1780.0,9.6,0.2,False,16,10,0
+russell,mercedes,suzuka,Japanese GP,2026-03-29,3,3.7338898,0.7329541431063259,1760.0,10.4,0.2,False,16,10,0
+sainz,williams,suzuka,Japanese GP,2026-03-29,3,10.3118105,0.09730365260824547,1660.0,5.0,0.2,False,16,10,0
+stroll,aston_martin,suzuka,Japanese GP,2026-03-29,3,14.0947485,0.0047478963502425985,1380.0,0.0,0.2,False,16,10,0
+lindblad,racing_bulls,suzuka,Japanese GP,2026-03-29,3,12.924902,0.12432151695840571,1390.0,11.200000000000001,0.2,False,16,10,0
+albon,williams,miami,Miami GP,2026-05-03,4,13.458135,0.01179530680791202,1580.0,0.0,0.3,True,27,12,1
+alonso,aston_martin,miami,Miami GP,2026-05-03,4,8.598284,0.11278911409921416,1700.0,1.4,0.3,True,27,12,1
+antonelli,mercedes,miami,Miami GP,2026-05-03,4,9.9813595,0.15152670312733224,1640.0,10.2,0.3,True,27,12,1
+bearman,haas,miami,Miami GP,2026-05-03,4,11.251415,0.02375739852035524,1500.0,4.6,0.3,True,27,12,1
+bortoleto,audi,miami,Miami GP,2026-05-03,4,10.938739,0.0917002559124404,1460.0,0.2,0.3,True,27,12,1
+bottas,cadillac,miami,Miami GP,2026-05-03,4,11.016532,0.041113080052691174,1480.0,0.0,0.3,True,27,12,1
+colapinto,alpine,miami,Miami GP,2026-05-03,4,14.551323,0.006266225433041364,1470.0,0.0,0.3,True,27,12,1
+gasly,alpine,miami,Miami GP,2026-05-03,4,14.743868,0.004340716649244722,1490.0,0.2,0.3,True,27,12,1
+hadjar,red_bull,miami,Miami GP,2026-05-03,4,9.06944,0.04679184886877901,1510.0,2.4,0.3,True,27,12,1
+hamilton,ferrari,miami,Miami GP,2026-05-03,4,12.952376,0.013765867965578474,1780.0,4.0,0.3,True,27,12,1
+hulkenberg,audi,miami,Miami GP,2026-05-03,4,14.187294,0.004923951927798411,1530.0,2.4,0.3,True,27,12,1
+lawson,racing_bulls,miami,Miami GP,2026-05-03,4,12.35611,0.012316146998968679,1560.0,1.6,0.3,True,27,12,1
+leclerc,ferrari,miami,Miami GP,2026-05-03,4,7.8649764,0.48883269378957406,1800.0,9.8,0.3,True,27,12,1
+max_verstappen,red_bull,miami,Miami GP,2026-05-03,4,5.407521,0.9226837768810348,1950.0,21.0,0.3,True,27,12,1
+norris,mclaren,miami,Miami GP,2026-05-03,4,3.273785,0.9080472363207618,1820.0,16.0,0.3,True,27,12,1
+ocon,haas,miami,Miami GP,2026-05-03,4,10.850028,0.04339993658430228,1520.0,0.8,0.3,True,27,12,1
+perez,cadillac,miami,Miami GP,2026-05-03,4,12.714426,0.03218759116080872,1460.0,1.4,0.3,True,27,12,1
+piastri,mclaren,miami,Miami GP,2026-05-03,4,4.3163166,0.8772929574549615,1780.0,9.6,0.3,True,27,12,1
+russell,mercedes,miami,Miami GP,2026-05-03,4,3.3862643,0.7262039752415387,1760.0,10.4,0.3,True,27,12,1
+sainz,williams,miami,Miami GP,2026-05-03,4,9.782418,0.0884266201294228,1660.0,5.0,0.3,True,27,12,1
+stroll,aston_martin,miami,Miami GP,2026-05-03,4,13.544602,0.0014528815616353039,1380.0,0.0,0.3,True,27,12,1
+lindblad,racing_bulls,miami,Miami GP,2026-05-03,4,11.926082,0.13060086551694206,1390.0,11.200000000000001,0.3,True,27,12,1
+albon,williams,villeneuve,Canadian GP,2026-05-24,5,13.328568,0.012783818636024947,1580.0,0.0,0.25,True,22,14,0
+alonso,aston_martin,villeneuve,Canadian GP,2026-05-24,5,9.162927,0.10835500283646515,1700.0,1.4,0.25,True,22,14,0
+antonelli,mercedes,villeneuve,Canadian GP,2026-05-24,5,9.331169,0.19448351196581262,1640.0,10.2,0.25,True,22,14,0
+bearman,haas,villeneuve,Canadian GP,2026-05-24,5,11.54667,0.02492412011104848,1500.0,4.6,0.25,True,22,14,0
+bortoleto,audi,villeneuve,Canadian GP,2026-05-24,5,11.877879,0.0660582783859834,1460.0,0.2,0.25,True,22,14,0
+bottas,cadillac,villeneuve,Canadian GP,2026-05-24,5,12.354528,0.035033829354142954,1480.0,0.0,0.25,True,22,14,0
+colapinto,alpine,villeneuve,Canadian GP,2026-05-24,5,14.70473,0.0064982933399099175,1470.0,0.0,0.25,True,22,14,0
+gasly,alpine,villeneuve,Canadian GP,2026-05-24,5,14.980018,0.005348038122195532,1490.0,0.2,0.25,True,22,14,0
+hadjar,red_bull,villeneuve,Canadian GP,2026-05-24,5,9.8835125,0.04004399348507228,1510.0,2.4,0.25,True,22,14,0
+hamilton,ferrari,villeneuve,Canadian GP,2026-05-24,5,12.506632,0.016557344004541674,1780.0,4.0,0.25,True,22,14,0
+hulkenberg,audi,villeneuve,Canadian GP,2026-05-24,5,14.129853,0.006168484196388744,1530.0,2.4,0.25,True,22,14,0
+lawson,racing_bulls,villeneuve,Canadian GP,2026-05-24,5,12.266493,0.0136333788815061,1560.0,1.6,0.25,True,22,14,0
+leclerc,ferrari,villeneuve,Canadian GP,2026-05-24,5,7.423751,0.5055154513748592,1800.0,9.8,0.25,True,22,14,0
+max_verstappen,red_bull,villeneuve,Canadian GP,2026-05-24,5,5.777615,0.8974671836401662,1950.0,21.0,0.25,True,22,14,0
+norris,mclaren,villeneuve,Canadian GP,2026-05-24,5,2.596822,0.9190679403759154,1820.0,16.0,0.25,True,22,14,0
+ocon,haas,villeneuve,Canadian GP,2026-05-24,5,11.847605,0.03125378206670848,1520.0,0.8,0.25,True,22,14,0
+perez,cadillac,villeneuve,Canadian GP,2026-05-24,5,13.183217,0.02860686429502254,1460.0,1.4,0.25,True,22,14,0
+piastri,mclaren,villeneuve,Canadian GP,2026-05-24,5,4.2202296,0.8932218566073424,1780.0,9.6,0.25,True,22,14,0
+russell,mercedes,villeneuve,Canadian GP,2026-05-24,5,2.472385,0.7814831736130551,1760.0,10.4,0.25,True,22,14,0
+sainz,williams,villeneuve,Canadian GP,2026-05-24,5,9.741421,0.09624870102481523,1660.0,5.0,0.25,True,22,14,0
+stroll,aston_martin,villeneuve,Canadian GP,2026-05-24,5,13.648115,0.0016268542048905573,1380.0,0.0,0.25,True,22,14,0
+lindblad,racing_bulls,villeneuve,Canadian GP,2026-05-24,5,11.848906,0.14320634995789636,1390.0,11.200000000000001,0.25,True,22,14,0
+albon,williams,monaco,Monaco GP,2026-06-07,6,13.458135,0.01179530680791202,1580.0,0.0,0.18,False,22,8,0
+alonso,aston_martin,monaco,Monaco GP,2026-06-07,6,8.598284,0.11278911409921416,1700.0,1.4,0.18,False,22,8,0
+antonelli,mercedes,monaco,Monaco GP,2026-06-07,6,9.9813595,0.15152670312733224,1640.0,10.2,0.18,False,22,8,0
+bearman,haas,monaco,Monaco GP,2026-06-07,6,11.251415,0.02375739852035524,1500.0,4.6,0.18,False,22,8,0
+bortoleto,audi,monaco,Monaco GP,2026-06-07,6,10.938739,0.0917002559124404,1460.0,0.2,0.18,False,22,8,0
+bottas,cadillac,monaco,Monaco GP,2026-06-07,6,11.016532,0.041113080052691174,1480.0,0.0,0.18,False,22,8,0
+colapinto,alpine,monaco,Monaco GP,2026-06-07,6,14.551323,0.006266225433041364,1470.0,0.0,0.18,False,22,8,0
+gasly,alpine,monaco,Monaco GP,2026-06-07,6,14.743868,0.004340716649244722,1490.0,0.2,0.18,False,22,8,0
+hadjar,red_bull,monaco,Monaco GP,2026-06-07,6,9.06944,0.04679184886877901,1510.0,2.4,0.18,False,22,8,0
+hamilton,ferrari,monaco,Monaco GP,2026-06-07,6,12.952376,0.013765867965578474,1780.0,4.0,0.18,False,22,8,0
+hulkenberg,audi,monaco,Monaco GP,2026-06-07,6,14.187294,0.004923951927798411,1530.0,2.4,0.18,False,22,8,0
+lawson,racing_bulls,monaco,Monaco GP,2026-06-07,6,12.35611,0.012316146998968679,1560.0,1.6,0.18,False,22,8,0
+leclerc,ferrari,monaco,Monaco GP,2026-06-07,6,7.8649764,0.48883269378957406,1800.0,9.8,0.18,False,22,8,0
+max_verstappen,red_bull,monaco,Monaco GP,2026-06-07,6,5.407521,0.9226837768810348,1950.0,21.0,0.18,False,22,8,0
+norris,mclaren,monaco,Monaco GP,2026-06-07,6,3.273785,0.9080472363207618,1820.0,16.0,0.18,False,22,8,0
+ocon,haas,monaco,Monaco GP,2026-06-07,6,10.850028,0.04339993658430228,1520.0,0.8,0.18,False,22,8,0
+perez,cadillac,monaco,Monaco GP,2026-06-07,6,12.714426,0.03218759116080872,1460.0,1.4,0.18,False,22,8,0
+piastri,mclaren,monaco,Monaco GP,2026-06-07,6,4.3163166,0.8772929574549615,1780.0,9.6,0.18,False,22,8,0
+russell,mercedes,monaco,Monaco GP,2026-06-07,6,3.3862643,0.7262039752415387,1760.0,10.4,0.18,False,22,8,0
+sainz,williams,monaco,Monaco GP,2026-06-07,6,9.782418,0.0884266201294228,1660.0,5.0,0.18,False,22,8,0
+stroll,aston_martin,monaco,Monaco GP,2026-06-07,6,13.544602,0.0014528815616353039,1380.0,0.0,0.18,False,22,8,0
+lindblad,racing_bulls,monaco,Monaco GP,2026-06-07,6,11.926082,0.13060086551694206,1390.0,11.200000000000001,0.18,False,22,8,0
+albon,williams,barcelona,Barcelona-Catalunya GP,2026-06-21,7,14.516661,0.00952097280604542,1580.0,0.0,0.08,False,26,16,0
+alonso,aston_martin,barcelona,Barcelona-Catalunya GP,2026-06-21,7,8.784692,0.08072232338423453,1700.0,1.4,0.08,False,26,16,0
+antonelli,mercedes,barcelona,Barcelona-Catalunya GP,2026-06-21,7,9.526926,0.18560285473562355,1640.0,10.2,0.08,False,26,16,0
+bearman,haas,barcelona,Barcelona-Catalunya GP,2026-06-21,7,11.623703,0.020838072568209413,1500.0,4.6,0.08,False,26,16,0
+bortoleto,audi,barcelona,Barcelona-Catalunya GP,2026-06-21,7,11.395468,0.09963100457835193,1460.0,0.2,0.08,False,26,16,0
+bottas,cadillac,barcelona,Barcelona-Catalunya GP,2026-06-21,7,12.867664,0.03696553576482314,1480.0,0.0,0.08,False,26,16,0
+colapinto,alpine,barcelona,Barcelona-Catalunya GP,2026-06-21,7,14.829338,0.007146923841473072,1470.0,0.0,0.08,False,26,16,0
+gasly,alpine,barcelona,Barcelona-Catalunya GP,2026-06-21,7,15.53915,0.00517066167599002,1490.0,0.2,0.08,False,26,16,0
+hadjar,red_bull,barcelona,Barcelona-Catalunya GP,2026-06-21,7,9.661045,0.03777348167892368,1510.0,2.4,0.08,False,26,16,0
+hamilton,ferrari,barcelona,Barcelona-Catalunya GP,2026-06-21,7,12.325946,0.015217201010717399,1780.0,4.0,0.08,False,26,16,0
+hulkenberg,audi,barcelona,Barcelona-Catalunya GP,2026-06-21,7,13.8574295,0.004384938134893848,1530.0,2.4,0.08,False,26,16,0
+lawson,racing_bulls,barcelona,Barcelona-Catalunya GP,2026-06-21,7,11.942405,0.01225743090115067,1560.0,1.6,0.08,False,26,16,0
+leclerc,ferrari,barcelona,Barcelona-Catalunya GP,2026-06-21,7,7.248353,0.5309775445062676,1800.0,9.8,0.08,False,26,16,0
+max_verstappen,red_bull,barcelona,Barcelona-Catalunya GP,2026-06-21,7,4.9102917,0.9296751930667453,1950.0,21.0,0.08,False,26,16,0
+norris,mclaren,barcelona,Barcelona-Catalunya GP,2026-06-21,7,2.4062057,0.8992382907971124,1820.0,16.0,0.08,False,26,16,0
+ocon,haas,barcelona,Barcelona-Catalunya GP,2026-06-21,7,11.681383,0.03389543861647057,1520.0,0.8,0.08,False,26,16,0
+perez,cadillac,barcelona,Barcelona-Catalunya GP,2026-06-21,7,13.84314,0.028722924393991166,1460.0,1.4,0.08,False,26,16,0
+piastri,mclaren,barcelona,Barcelona-Catalunya GP,2026-06-21,7,3.4785128,0.8721229514693831,1780.0,9.6,0.08,False,26,16,0
+russell,mercedes,barcelona,Barcelona-Catalunya GP,2026-06-21,7,3.7338898,0.7329541431063259,1760.0,10.4,0.08,False,26,16,0
+sainz,williams,barcelona,Barcelona-Catalunya GP,2026-06-21,7,10.3118105,0.09730365260824547,1660.0,5.0,0.08,False,26,16,0
+stroll,aston_martin,barcelona,Barcelona-Catalunya GP,2026-06-21,7,14.0947485,0.0047478963502425985,1380.0,0.0,0.08,False,26,16,0
+lindblad,racing_bulls,barcelona,Barcelona-Catalunya GP,2026-06-21,7,12.924902,0.12432151695840571,1390.0,11.200000000000001,0.08,False,26,16,0
+albon,williams,red_bull_ring,Austrian GP,2026-07-05,8,13.284212,0.009792923776217039,1580.0,0.0,0.28,False,22,10,1
+alonso,aston_martin,red_bull_ring,Austrian GP,2026-07-05,8,8.278171,0.07690238991655855,1700.0,1.4,0.28,False,22,10,1
+antonelli,mercedes,red_bull_ring,Austrian GP,2026-07-05,8,10.072225,0.17658359768111792,1640.0,10.2,0.28,False,22,10,1
+bearman,haas,red_bull_ring,Austrian GP,2026-07-05,8,11.692988,0.029313062025397893,1500.0,4.6,0.28,False,22,10,1
+bortoleto,audi,red_bull_ring,Austrian GP,2026-07-05,8,10.858277,0.07450945815899589,1460.0,0.2,0.28,False,22,10,1
+bottas,cadillac,red_bull_ring,Austrian GP,2026-07-05,8,11.899437,0.03391942497544738,1480.0,0.0,0.28,False,22,10,1
+colapinto,alpine,red_bull_ring,Austrian GP,2026-07-05,8,14.575473,0.007440027747849755,1470.0,0.0,0.28,False,22,10,1
+gasly,alpine,red_bull_ring,Austrian GP,2026-07-05,8,15.235826,0.004535068693233317,1490.0,0.2,0.28,False,22,10,1
+hadjar,red_bull,red_bull_ring,Austrian GP,2026-07-05,8,9.21388,0.04706314144109485,1510.0,2.4,0.28,False,22,10,1
+hamilton,ferrari,red_bull_ring,Austrian GP,2026-07-05,8,12.881857,0.017491854287519707,1780.0,4.0,0.28,False,22,10,1
+hulkenberg,audi,red_bull_ring,Austrian GP,2026-07-05,8,13.944201,0.00630894690308182,1530.0,2.4,0.28,False,22,10,1
+lawson,racing_bulls,red_bull_ring,Austrian GP,2026-07-05,8,11.377625,0.013809776897717455,1560.0,1.6,0.28,False,22,10,1
+leclerc,ferrari,red_bull_ring,Austrian GP,2026-07-05,8,7.470127,0.6140439194349628,1800.0,9.8,0.28,False,22,10,1
+max_verstappen,red_bull,red_bull_ring,Austrian GP,2026-07-05,8,5.9136133,0.9248398267813897,1950.0,21.0,0.28,False,22,10,1
+norris,mclaren,red_bull_ring,Austrian GP,2026-07-05,8,2.528937,0.900894446654773,1820.0,16.0,0.28,False,22,10,1
+ocon,haas,red_bull_ring,Austrian GP,2026-07-05,8,10.982104,0.03678174398624712,1520.0,0.8,0.28,False,22,10,1
+perez,cadillac,red_bull_ring,Austrian GP,2026-07-05,8,12.8332205,0.03666982662677321,1460.0,1.4,0.28,False,22,10,1
+piastri,mclaren,red_bull_ring,Austrian GP,2026-07-05,8,3.6119292,0.8796340591457016,1780.0,9.6,0.28,False,22,10,1
+russell,mercedes,red_bull_ring,Austrian GP,2026-07-05,8,2.9223619,0.753812969079985,1760.0,10.4,0.28,False,22,10,1
+sainz,williams,red_bull_ring,Austrian GP,2026-07-05,8,9.780542,0.08121717112329864,1660.0,5.0,0.28,False,22,10,1
+stroll,aston_martin,red_bull_ring,Austrian GP,2026-07-05,8,13.495591,0.0020790375435537087,1380.0,0.0,0.28,False,22,10,1
+lindblad,racing_bulls,red_bull_ring,Austrian GP,2026-07-05,8,12.030803,0.1417449254592781,1390.0,11.200000000000001,0.28,False,22,10,1
+albon,williams,silverstone,British GP,2026-07-19,9,13.284212,0.009792923776217039,1580.0,0.0,0.35,True,18,20,1
+alonso,aston_martin,silverstone,British GP,2026-07-19,9,8.278171,0.07690238991655855,1700.0,1.4,0.35,True,18,20,1
+antonelli,mercedes,silverstone,British GP,2026-07-19,9,10.072225,0.17658359768111792,1640.0,10.2,0.35,True,18,20,1
+bearman,haas,silverstone,British GP,2026-07-19,9,11.692988,0.029313062025397893,1500.0,4.6,0.35,True,18,20,1
+bortoleto,audi,silverstone,British GP,2026-07-19,9,10.858277,0.07450945815899589,1460.0,0.2,0.35,True,18,20,1
+bottas,cadillac,silverstone,British GP,2026-07-19,9,11.899437,0.03391942497544738,1480.0,0.0,0.35,True,18,20,1
+colapinto,alpine,silverstone,British GP,2026-07-19,9,14.575473,0.007440027747849755,1470.0,0.0,0.35,True,18,20,1
+gasly,alpine,silverstone,British GP,2026-07-19,9,15.235826,0.004535068693233317,1490.0,0.2,0.35,True,18,20,1
+hadjar,red_bull,silverstone,British GP,2026-07-19,9,9.21388,0.04706314144109485,1510.0,2.4,0.35,True,18,20,1
+hamilton,ferrari,silverstone,British GP,2026-07-19,9,12.881857,0.017491854287519707,1780.0,4.0,0.35,True,18,20,1
+hulkenberg,audi,silverstone,British GP,2026-07-19,9,13.944201,0.00630894690308182,1530.0,2.4,0.35,True,18,20,1
+lawson,racing_bulls,silverstone,British GP,2026-07-19,9,11.377625,0.013809776897717455,1560.0,1.6,0.35,True,18,20,1
+leclerc,ferrari,silverstone,British GP,2026-07-19,9,7.470127,0.6140439194349628,1800.0,9.8,0.35,True,18,20,1
+max_verstappen,red_bull,silverstone,British GP,2026-07-19,9,5.9136133,0.9248398267813897,1950.0,21.0,0.35,True,18,20,1
+norris,mclaren,silverstone,British GP,2026-07-19,9,2.528937,0.900894446654773,1820.0,16.0,0.35,True,18,20,1
+ocon,haas,silverstone,British GP,2026-07-19,9,10.982104,0.03678174398624712,1520.0,0.8,0.35,True,18,20,1
+perez,cadillac,silverstone,British GP,2026-07-19,9,12.8332205,0.03666982662677321,1460.0,1.4,0.35,True,18,20,1
+piastri,mclaren,silverstone,British GP,2026-07-19,9,3.6119292,0.8796340591457016,1780.0,9.6,0.35,True,18,20,1
+russell,mercedes,silverstone,British GP,2026-07-19,9,2.9223619,0.753812969079985,1760.0,10.4,0.35,True,18,20,1
+sainz,williams,silverstone,British GP,2026-07-19,9,9.780542,0.08121717112329864,1660.0,5.0,0.35,True,18,20,1
+stroll,aston_martin,silverstone,British GP,2026-07-19,9,13.495591,0.0020790375435537087,1380.0,0.0,0.35,True,18,20,1
+lindblad,racing_bulls,silverstone,British GP,2026-07-19,9,12.030803,0.1417449254592781,1390.0,11.200000000000001,0.35,True,18,20,1
+albon,williams,hungaroring,Hungarian GP,2026-08-02,10,14.516661,0.00952097280604542,1580.0,0.0,0.15,False,30,8,0
+alonso,aston_martin,hungaroring,Hungarian GP,2026-08-02,10,8.784692,0.08072232338423453,1700.0,1.4,0.15,False,30,8,0
+antonelli,mercedes,hungaroring,Hungarian GP,2026-08-02,10,9.526926,0.18560285473562355,1640.0,10.2,0.15,False,30,8,0
+bearman,haas,hungaroring,Hungarian GP,2026-08-02,10,11.623703,0.020838072568209413,1500.0,4.6,0.15,False,30,8,0
+bortoleto,audi,hungaroring,Hungarian GP,2026-08-02,10,11.395468,0.09963100457835193,1460.0,0.2,0.15,False,30,8,0
+bottas,cadillac,hungaroring,Hungarian GP,2026-08-02,10,12.867664,0.03696553576482314,1480.0,0.0,0.15,False,30,8,0
+colapinto,alpine,hungaroring,Hungarian GP,2026-08-02,10,14.829338,0.007146923841473072,1470.0,0.0,0.15,False,30,8,0
+gasly,alpine,hungaroring,Hungarian GP,2026-08-02,10,15.53915,0.00517066167599002,1490.0,0.2,0.15,False,30,8,0
+hadjar,red_bull,hungaroring,Hungarian GP,2026-08-02,10,9.661045,0.03777348167892368,1510.0,2.4,0.15,False,30,8,0
+hamilton,ferrari,hungaroring,Hungarian GP,2026-08-02,10,12.325946,0.015217201010717399,1780.0,4.0,0.15,False,30,8,0
+hulkenberg,audi,hungaroring,Hungarian GP,2026-08-02,10,13.8574295,0.004384938134893848,1530.0,2.4,0.15,False,30,8,0
+lawson,racing_bulls,hungaroring,Hungarian GP,2026-08-02,10,11.942405,0.01225743090115067,1560.0,1.6,0.15,False,30,8,0
+leclerc,ferrari,hungaroring,Hungarian GP,2026-08-02,10,7.248353,0.5309775445062676,1800.0,9.8,0.15,False,30,8,0
+max_verstappen,red_bull,hungaroring,Hungarian GP,2026-08-02,10,4.9102917,0.9296751930667453,1950.0,21.0,0.15,False,30,8,0
+norris,mclaren,hungaroring,Hungarian GP,2026-08-02,10,2.4062057,0.8992382907971124,1820.0,16.0,0.15,False,30,8,0
+ocon,haas,hungaroring,Hungarian GP,2026-08-02,10,11.681383,0.03389543861647057,1520.0,0.8,0.15,False,30,8,0
+perez,cadillac,hungaroring,Hungarian GP,2026-08-02,10,13.84314,0.028722924393991166,1460.0,1.4,0.15,False,30,8,0
+piastri,mclaren,hungaroring,Hungarian GP,2026-08-02,10,3.4785128,0.8721229514693831,1780.0,9.6,0.15,False,30,8,0
+russell,mercedes,hungaroring,Hungarian GP,2026-08-02,10,3.7338898,0.7329541431063259,1760.0,10.4,0.15,False,30,8,0
+sainz,williams,hungaroring,Hungarian GP,2026-08-02,10,10.3118105,0.09730365260824547,1660.0,5.0,0.15,False,30,8,0
+stroll,aston_martin,hungaroring,Hungarian GP,2026-08-02,10,14.0947485,0.0047478963502425985,1380.0,0.0,0.15,False,30,8,0
+lindblad,racing_bulls,hungaroring,Hungarian GP,2026-08-02,10,12.924902,0.12432151695840571,1390.0,11.200000000000001,0.15,False,30,8,0
+albon,williams,spa,Belgian GP,2026-08-16,11,13.284212,0.009792923776217039,1580.0,0.0,0.4,False,16,18,1
+alonso,aston_martin,spa,Belgian GP,2026-08-16,11,8.278171,0.07690238991655855,1700.0,1.4,0.4,False,16,18,1
+antonelli,mercedes,spa,Belgian GP,2026-08-16,11,10.072225,0.17658359768111792,1640.0,10.2,0.4,False,16,18,1
+bearman,haas,spa,Belgian GP,2026-08-16,11,11.692988,0.029313062025397893,1500.0,4.6,0.4,False,16,18,1
+bortoleto,audi,spa,Belgian GP,2026-08-16,11,10.858277,0.07450945815899589,1460.0,0.2,0.4,False,16,18,1
+bottas,cadillac,spa,Belgian GP,2026-08-16,11,11.899437,0.03391942497544738,1480.0,0.0,0.4,False,16,18,1
+colapinto,alpine,spa,Belgian GP,2026-08-16,11,14.575473,0.007440027747849755,1470.0,0.0,0.4,False,16,18,1
+gasly,alpine,spa,Belgian GP,2026-08-16,11,15.235826,0.004535068693233317,1490.0,0.2,0.4,False,16,18,1
+hadjar,red_bull,spa,Belgian GP,2026-08-16,11,9.21388,0.04706314144109485,1510.0,2.4,0.4,False,16,18,1
+hamilton,ferrari,spa,Belgian GP,2026-08-16,11,12.881857,0.017491854287519707,1780.0,4.0,0.4,False,16,18,1
+hulkenberg,audi,spa,Belgian GP,2026-08-16,11,13.944201,0.00630894690308182,1530.0,2.4,0.4,False,16,18,1
+lawson,racing_bulls,spa,Belgian GP,2026-08-16,11,11.377625,0.013809776897717455,1560.0,1.6,0.4,False,16,18,1
+leclerc,ferrari,spa,Belgian GP,2026-08-16,11,7.470127,0.6140439194349628,1800.0,9.8,0.4,False,16,18,1
+max_verstappen,red_bull,spa,Belgian GP,2026-08-16,11,5.9136133,0.9248398267813897,1950.0,21.0,0.4,False,16,18,1
+norris,mclaren,spa,Belgian GP,2026-08-16,11,2.528937,0.900894446654773,1820.0,16.0,0.4,False,16,18,1
+ocon,haas,spa,Belgian GP,2026-08-16,11,10.982104,0.03678174398624712,1520.0,0.8,0.4,False,16,18,1
+perez,cadillac,spa,Belgian GP,2026-08-16,11,12.8332205,0.03666982662677321,1460.0,1.4,0.4,False,16,18,1
+piastri,mclaren,spa,Belgian GP,2026-08-16,11,3.6119292,0.8796340591457016,1780.0,9.6,0.4,False,16,18,1
+russell,mercedes,spa,Belgian GP,2026-08-16,11,2.9223619,0.753812969079985,1760.0,10.4,0.4,False,16,18,1
+sainz,williams,spa,Belgian GP,2026-08-16,11,9.780542,0.08121717112329864,1660.0,5.0,0.4,False,16,18,1
+stroll,aston_martin,spa,Belgian GP,2026-08-16,11,13.495591,0.0020790375435537087,1380.0,0.0,0.4,False,16,18,1
+lindblad,racing_bulls,spa,Belgian GP,2026-08-16,11,12.030803,0.1417449254592781,1390.0,11.200000000000001,0.4,False,16,18,1
+albon,williams,zandvoort,Dutch GP,2026-08-30,12,14.516661,0.00952097280604542,1580.0,0.0,0.3,True,18,22,1
+alonso,aston_martin,zandvoort,Dutch GP,2026-08-30,12,8.784692,0.08072232338423453,1700.0,1.4,0.3,True,18,22,1
+antonelli,mercedes,zandvoort,Dutch GP,2026-08-30,12,9.526926,0.18560285473562355,1640.0,10.2,0.3,True,18,22,1
+bearman,haas,zandvoort,Dutch GP,2026-08-30,12,11.623703,0.020838072568209413,1500.0,4.6,0.3,True,18,22,1
+bortoleto,audi,zandvoort,Dutch GP,2026-08-30,12,11.395468,0.09963100457835193,1460.0,0.2,0.3,True,18,22,1
+bottas,cadillac,zandvoort,Dutch GP,2026-08-30,12,12.867664,0.03696553576482314,1480.0,0.0,0.3,True,18,22,1
+colapinto,alpine,zandvoort,Dutch GP,2026-08-30,12,14.829338,0.007146923841473072,1470.0,0.0,0.3,True,18,22,1
+gasly,alpine,zandvoort,Dutch GP,2026-08-30,12,15.53915,0.00517066167599002,1490.0,0.2,0.3,True,18,22,1
+hadjar,red_bull,zandvoort,Dutch GP,2026-08-30,12,9.661045,0.03777348167892368,1510.0,2.4,0.3,True,18,22,1
+hamilton,ferrari,zandvoort,Dutch GP,2026-08-30,12,12.325946,0.015217201010717399,1780.0,4.0,0.3,True,18,22,1
+hulkenberg,audi,zandvoort,Dutch GP,2026-08-30,12,13.8574295,0.004384938134893848,1530.0,2.4,0.3,True,18,22,1
+lawson,racing_bulls,zandvoort,Dutch GP,2026-08-30,12,11.942405,0.01225743090115067,1560.0,1.6,0.3,True,18,22,1
+leclerc,ferrari,zandvoort,Dutch GP,2026-08-30,12,7.248353,0.5309775445062676,1800.0,9.8,0.3,True,18,22,1
+max_verstappen,red_bull,zandvoort,Dutch GP,2026-08-30,12,4.9102917,0.9296751930667453,1950.0,21.0,0.3,True,18,22,1
+norris,mclaren,zandvoort,Dutch GP,2026-08-30,12,2.4062057,0.8992382907971124,1820.0,16.0,0.3,True,18,22,1
+ocon,haas,zandvoort,Dutch GP,2026-08-30,12,11.681383,0.03389543861647057,1520.0,0.8,0.3,True,18,22,1
+perez,cadillac,zandvoort,Dutch GP,2026-08-30,12,13.84314,0.028722924393991166,1460.0,1.4,0.3,True,18,22,1
+piastri,mclaren,zandvoort,Dutch GP,2026-08-30,12,3.4785128,0.8721229514693831,1780.0,9.6,0.3,True,18,22,1
+russell,mercedes,zandvoort,Dutch GP,2026-08-30,12,3.7338898,0.7329541431063259,1760.0,10.4,0.3,True,18,22,1
+sainz,williams,zandvoort,Dutch GP,2026-08-30,12,10.3118105,0.09730365260824547,1660.0,5.0,0.3,True,18,22,1
+stroll,aston_martin,zandvoort,Dutch GP,2026-08-30,12,14.0947485,0.0047478963502425985,1380.0,0.0,0.3,True,18,22,1
+lindblad,racing_bulls,zandvoort,Dutch GP,2026-08-30,12,12.924902,0.12432151695840571,1390.0,11.200000000000001,0.3,True,18,22,1
+albon,williams,madrid,Spanish GP (Madrid),2026-09-13,13,13.458135,0.01179530680791202,1580.0,0.0,0.08,False,28,12,0
+alonso,aston_martin,madrid,Spanish GP (Madrid),2026-09-13,13,8.598284,0.11278911409921416,1700.0,1.4,0.08,False,28,12,0
+antonelli,mercedes,madrid,Spanish GP (Madrid),2026-09-13,13,9.9813595,0.15152670312733224,1640.0,10.2,0.08,False,28,12,0
+bearman,haas,madrid,Spanish GP (Madrid),2026-09-13,13,11.251415,0.02375739852035524,1500.0,4.6,0.08,False,28,12,0
+bortoleto,audi,madrid,Spanish GP (Madrid),2026-09-13,13,10.938739,0.0917002559124404,1460.0,0.2,0.08,False,28,12,0
+bottas,cadillac,madrid,Spanish GP (Madrid),2026-09-13,13,11.016532,0.041113080052691174,1480.0,0.0,0.08,False,28,12,0
+colapinto,alpine,madrid,Spanish GP (Madrid),2026-09-13,13,14.551323,0.006266225433041364,1470.0,0.0,0.08,False,28,12,0
+gasly,alpine,madrid,Spanish GP (Madrid),2026-09-13,13,14.743868,0.004340716649244722,1490.0,0.2,0.08,False,28,12,0
+hadjar,red_bull,madrid,Spanish GP (Madrid),2026-09-13,13,9.06944,0.04679184886877901,1510.0,2.4,0.08,False,28,12,0
+hamilton,ferrari,madrid,Spanish GP (Madrid),2026-09-13,13,12.952376,0.013765867965578474,1780.0,4.0,0.08,False,28,12,0
+hulkenberg,audi,madrid,Spanish GP (Madrid),2026-09-13,13,14.187294,0.004923951927798411,1530.0,2.4,0.08,False,28,12,0
+lawson,racing_bulls,madrid,Spanish GP (Madrid),2026-09-13,13,12.35611,0.012316146998968679,1560.0,1.6,0.08,False,28,12,0
+leclerc,ferrari,madrid,Spanish GP (Madrid),2026-09-13,13,7.8649764,0.48883269378957406,1800.0,9.8,0.08,False,28,12,0
+max_verstappen,red_bull,madrid,Spanish GP (Madrid),2026-09-13,13,5.407521,0.9226837768810348,1950.0,21.0,0.08,False,28,12,0
+norris,mclaren,madrid,Spanish GP (Madrid),2026-09-13,13,3.273785,0.9080472363207618,1820.0,16.0,0.08,False,28,12,0
+ocon,haas,madrid,Spanish GP (Madrid),2026-09-13,13,10.850028,0.04339993658430228,1520.0,0.8,0.08,False,28,12,0
+perez,cadillac,madrid,Spanish GP (Madrid),2026-09-13,13,12.714426,0.03218759116080872,1460.0,1.4,0.08,False,28,12,0
+piastri,mclaren,madrid,Spanish GP (Madrid),2026-09-13,13,4.3163166,0.8772929574549615,1780.0,9.6,0.08,False,28,12,0
+russell,mercedes,madrid,Spanish GP (Madrid),2026-09-13,13,3.3862643,0.7262039752415387,1760.0,10.4,0.08,False,28,12,0
+sainz,williams,madrid,Spanish GP (Madrid),2026-09-13,13,9.782418,0.0884266201294228,1660.0,5.0,0.08,False,28,12,0
+stroll,aston_martin,madrid,Spanish GP (Madrid),2026-09-13,13,13.544602,0.0014528815616353039,1380.0,0.0,0.08,False,28,12,0
+lindblad,racing_bulls,madrid,Spanish GP (Madrid),2026-09-13,13,11.926082,0.13060086551694206,1390.0,11.200000000000001,0.08,False,28,12,0
+albon,williams,baku,Azerbaijan GP,2026-09-20,14,13.458135,0.01179530680791202,1580.0,0.0,0.05,False,24,12,0
+alonso,aston_martin,baku,Azerbaijan GP,2026-09-20,14,8.598284,0.11278911409921416,1700.0,1.4,0.05,False,24,12,0
+antonelli,mercedes,baku,Azerbaijan GP,2026-09-20,14,9.9813595,0.15152670312733224,1640.0,10.2,0.05,False,24,12,0
+bearman,haas,baku,Azerbaijan GP,2026-09-20,14,11.251415,0.02375739852035524,1500.0,4.6,0.05,False,24,12,0
+bortoleto,audi,baku,Azerbaijan GP,2026-09-20,14,10.938739,0.0917002559124404,1460.0,0.2,0.05,False,24,12,0
+bottas,cadillac,baku,Azerbaijan GP,2026-09-20,14,11.016532,0.041113080052691174,1480.0,0.0,0.05,False,24,12,0
+colapinto,alpine,baku,Azerbaijan GP,2026-09-20,14,14.551323,0.006266225433041364,1470.0,0.0,0.05,False,24,12,0
+gasly,alpine,baku,Azerbaijan GP,2026-09-20,14,14.743868,0.004340716649244722,1490.0,0.2,0.05,False,24,12,0
+hadjar,red_bull,baku,Azerbaijan GP,2026-09-20,14,9.06944,0.04679184886877901,1510.0,2.4,0.05,False,24,12,0
+hamilton,ferrari,baku,Azerbaijan GP,2026-09-20,14,12.952376,0.013765867965578474,1780.0,4.0,0.05,False,24,12,0
+hulkenberg,audi,baku,Azerbaijan GP,2026-09-20,14,14.187294,0.004923951927798411,1530.0,2.4,0.05,False,24,12,0
+lawson,racing_bulls,baku,Azerbaijan GP,2026-09-20,14,12.35611,0.012316146998968679,1560.0,1.6,0.05,False,24,12,0
+leclerc,ferrari,baku,Azerbaijan GP,2026-09-20,14,7.8649764,0.48883269378957406,1800.0,9.8,0.05,False,24,12,0
+max_verstappen,red_bull,baku,Azerbaijan GP,2026-09-20,14,5.407521,0.9226837768810348,1950.0,21.0,0.05,False,24,12,0
+norris,mclaren,baku,Azerbaijan GP,2026-09-20,14,3.273785,0.9080472363207618,1820.0,16.0,0.05,False,24,12,0
+ocon,haas,baku,Azerbaijan GP,2026-09-20,14,10.850028,0.04339993658430228,1520.0,0.8,0.05,False,24,12,0
+perez,cadillac,baku,Azerbaijan GP,2026-09-20,14,12.714426,0.03218759116080872,1460.0,1.4,0.05,False,24,12,0
+piastri,mclaren,baku,Azerbaijan GP,2026-09-20,14,4.3163166,0.8772929574549615,1780.0,9.6,0.05,False,24,12,0
+russell,mercedes,baku,Azerbaijan GP,2026-09-20,14,3.3862643,0.7262039752415387,1760.0,10.4,0.05,False,24,12,0
+sainz,williams,baku,Azerbaijan GP,2026-09-20,14,9.782418,0.0884266201294228,1660.0,5.0,0.05,False,24,12,0
+stroll,aston_martin,baku,Azerbaijan GP,2026-09-20,14,13.544602,0.0014528815616353039,1380.0,0.0,0.05,False,24,12,0
+lindblad,racing_bulls,baku,Azerbaijan GP,2026-09-20,14,11.926082,0.13060086551694206,1390.0,11.200000000000001,0.05,False,24,12,0
+albon,williams,marina_bay,Singapore GP,2026-10-04,15,13.458135,0.01179530680791202,1580.0,0.0,0.35,True,30,6,1
+alonso,aston_martin,marina_bay,Singapore GP,2026-10-04,15,8.598284,0.11278911409921416,1700.0,1.4,0.35,True,30,6,1
+antonelli,mercedes,marina_bay,Singapore GP,2026-10-04,15,9.9813595,0.15152670312733224,1640.0,10.2,0.35,True,30,6,1
+bearman,haas,marina_bay,Singapore GP,2026-10-04,15,11.251415,0.02375739852035524,1500.0,4.6,0.35,True,30,6,1
+bortoleto,audi,marina_bay,Singapore GP,2026-10-04,15,10.938739,0.0917002559124404,1460.0,0.2,0.35,True,30,6,1
+bottas,cadillac,marina_bay,Singapore GP,2026-10-04,15,11.016532,0.041113080052691174,1480.0,0.0,0.35,True,30,6,1
+colapinto,alpine,marina_bay,Singapore GP,2026-10-04,15,14.551323,0.006266225433041364,1470.0,0.0,0.35,True,30,6,1
+gasly,alpine,marina_bay,Singapore GP,2026-10-04,15,14.743868,0.004340716649244722,1490.0,0.2,0.35,True,30,6,1
+hadjar,red_bull,marina_bay,Singapore GP,2026-10-04,15,9.06944,0.04679184886877901,1510.0,2.4,0.35,True,30,6,1
+hamilton,ferrari,marina_bay,Singapore GP,2026-10-04,15,12.952376,0.013765867965578474,1780.0,4.0,0.35,True,30,6,1
+hulkenberg,audi,marina_bay,Singapore GP,2026-10-04,15,14.187294,0.004923951927798411,1530.0,2.4,0.35,True,30,6,1
+lawson,racing_bulls,marina_bay,Singapore GP,2026-10-04,15,12.35611,0.012316146998968679,1560.0,1.6,0.35,True,30,6,1
+leclerc,ferrari,marina_bay,Singapore GP,2026-10-04,15,7.8649764,0.48883269378957406,1800.0,9.8,0.35,True,30,6,1
+max_verstappen,red_bull,marina_bay,Singapore GP,2026-10-04,15,5.407521,0.9226837768810348,1950.0,21.0,0.35,True,30,6,1
+norris,mclaren,marina_bay,Singapore GP,2026-10-04,15,3.273785,0.9080472363207618,1820.0,16.0,0.35,True,30,6,1
+ocon,haas,marina_bay,Singapore GP,2026-10-04,15,10.850028,0.04339993658430228,1520.0,0.8,0.35,True,30,6,1
+perez,cadillac,marina_bay,Singapore GP,2026-10-04,15,12.714426,0.03218759116080872,1460.0,1.4,0.35,True,30,6,1
+piastri,mclaren,marina_bay,Singapore GP,2026-10-04,15,4.3163166,0.8772929574549615,1780.0,9.6,0.35,True,30,6,1
+russell,mercedes,marina_bay,Singapore GP,2026-10-04,15,3.3862643,0.7262039752415387,1760.0,10.4,0.35,True,30,6,1
+sainz,williams,marina_bay,Singapore GP,2026-10-04,15,9.782418,0.0884266201294228,1660.0,5.0,0.35,True,30,6,1
+stroll,aston_martin,marina_bay,Singapore GP,2026-10-04,15,13.544602,0.0014528815616353039,1380.0,0.0,0.35,True,30,6,1
+lindblad,racing_bulls,marina_bay,Singapore GP,2026-10-04,15,11.926082,0.13060086551694206,1390.0,11.200000000000001,0.35,True,30,6,1
+albon,williams,americas,US GP,2026-10-18,16,13.328568,0.012783818636024947,1580.0,0.0,0.2,False,24,14,0
+alonso,aston_martin,americas,US GP,2026-10-18,16,9.162927,0.10835500283646515,1700.0,1.4,0.2,False,24,14,0
+antonelli,mercedes,americas,US GP,2026-10-18,16,9.331169,0.19448351196581262,1640.0,10.2,0.2,False,24,14,0
+bearman,haas,americas,US GP,2026-10-18,16,11.54667,0.02492412011104848,1500.0,4.6,0.2,False,24,14,0
+bortoleto,audi,americas,US GP,2026-10-18,16,11.877879,0.0660582783859834,1460.0,0.2,0.2,False,24,14,0
+bottas,cadillac,americas,US GP,2026-10-18,16,12.354528,0.035033829354142954,1480.0,0.0,0.2,False,24,14,0
+colapinto,alpine,americas,US GP,2026-10-18,16,14.70473,0.0064982933399099175,1470.0,0.0,0.2,False,24,14,0
+gasly,alpine,americas,US GP,2026-10-18,16,14.980018,0.005348038122195532,1490.0,0.2,0.2,False,24,14,0
+hadjar,red_bull,americas,US GP,2026-10-18,16,9.8835125,0.04004399348507228,1510.0,2.4,0.2,False,24,14,0
+hamilton,ferrari,americas,US GP,2026-10-18,16,12.506632,0.016557344004541674,1780.0,4.0,0.2,False,24,14,0
+hulkenberg,audi,americas,US GP,2026-10-18,16,14.129853,0.006168484196388744,1530.0,2.4,0.2,False,24,14,0
+lawson,racing_bulls,americas,US GP,2026-10-18,16,12.266493,0.0136333788815061,1560.0,1.6,0.2,False,24,14,0
+leclerc,ferrari,americas,US GP,2026-10-18,16,7.423751,0.5055154513748592,1800.0,9.8,0.2,False,24,14,0
+max_verstappen,red_bull,americas,US GP,2026-10-18,16,5.777615,0.8974671836401662,1950.0,21.0,0.2,False,24,14,0
+norris,mclaren,americas,US GP,2026-10-18,16,2.596822,0.9190679403759154,1820.0,16.0,0.2,False,24,14,0
+ocon,haas,americas,US GP,2026-10-18,16,11.847605,0.03125378206670848,1520.0,0.8,0.2,False,24,14,0
+perez,cadillac,americas,US GP,2026-10-18,16,13.183217,0.02860686429502254,1460.0,1.4,0.2,False,24,14,0
+piastri,mclaren,americas,US GP,2026-10-18,16,4.2202296,0.8932218566073424,1780.0,9.6,0.2,False,24,14,0
+russell,mercedes,americas,US GP,2026-10-18,16,2.472385,0.7814831736130551,1760.0,10.4,0.2,False,24,14,0
+sainz,williams,americas,US GP,2026-10-18,16,9.741421,0.09624870102481523,1660.0,5.0,0.2,False,24,14,0
+stroll,aston_martin,americas,US GP,2026-10-18,16,13.648115,0.0016268542048905573,1380.0,0.0,0.2,False,24,14,0
+lindblad,racing_bulls,americas,US GP,2026-10-18,16,11.848906,0.14320634995789636,1390.0,11.200000000000001,0.2,False,24,14,0
+albon,williams,rodriguez,Mexico City GP,2026-10-25,17,13.328568,0.012783818636024947,1580.0,0.0,0.12,False,18,10,0
+alonso,aston_martin,rodriguez,Mexico City GP,2026-10-25,17,9.162927,0.10835500283646515,1700.0,1.4,0.12,False,18,10,0
+antonelli,mercedes,rodriguez,Mexico City GP,2026-10-25,17,9.331169,0.19448351196581262,1640.0,10.2,0.12,False,18,10,0
+bearman,haas,rodriguez,Mexico City GP,2026-10-25,17,11.54667,0.02492412011104848,1500.0,4.6,0.12,False,18,10,0
+bortoleto,audi,rodriguez,Mexico City GP,2026-10-25,17,11.877879,0.0660582783859834,1460.0,0.2,0.12,False,18,10,0
+bottas,cadillac,rodriguez,Mexico City GP,2026-10-25,17,12.354528,0.035033829354142954,1480.0,0.0,0.12,False,18,10,0
+colapinto,alpine,rodriguez,Mexico City GP,2026-10-25,17,14.70473,0.0064982933399099175,1470.0,0.0,0.12,False,18,10,0
+gasly,alpine,rodriguez,Mexico City GP,2026-10-25,17,14.980018,0.005348038122195532,1490.0,0.2,0.12,False,18,10,0
+hadjar,red_bull,rodriguez,Mexico City GP,2026-10-25,17,9.8835125,0.04004399348507228,1510.0,2.4,0.12,False,18,10,0
+hamilton,ferrari,rodriguez,Mexico City GP,2026-10-25,17,12.506632,0.016557344004541674,1780.0,4.0,0.12,False,18,10,0
+hulkenberg,audi,rodriguez,Mexico City GP,2026-10-25,17,14.129853,0.006168484196388744,1530.0,2.4,0.12,False,18,10,0
+lawson,racing_bulls,rodriguez,Mexico City GP,2026-10-25,17,12.266493,0.0136333788815061,1560.0,1.6,0.12,False,18,10,0
+leclerc,ferrari,rodriguez,Mexico City GP,2026-10-25,17,7.423751,0.5055154513748592,1800.0,9.8,0.12,False,18,10,0
+max_verstappen,red_bull,rodriguez,Mexico City GP,2026-10-25,17,5.777615,0.8974671836401662,1950.0,21.0,0.12,False,18,10,0
+norris,mclaren,rodriguez,Mexico City GP,2026-10-25,17,2.596822,0.9190679403759154,1820.0,16.0,0.12,False,18,10,0
+ocon,haas,rodriguez,Mexico City GP,2026-10-25,17,11.847605,0.03125378206670848,1520.0,0.8,0.12,False,18,10,0
+perez,cadillac,rodriguez,Mexico City GP,2026-10-25,17,13.183217,0.02860686429502254,1460.0,1.4,0.12,False,18,10,0
+piastri,mclaren,rodriguez,Mexico City GP,2026-10-25,17,4.2202296,0.8932218566073424,1780.0,9.6,0.12,False,18,10,0
+russell,mercedes,rodriguez,Mexico City GP,2026-10-25,17,2.472385,0.7814831736130551,1760.0,10.4,0.12,False,18,10,0
+sainz,williams,rodriguez,Mexico City GP,2026-10-25,17,9.741421,0.09624870102481523,1660.0,5.0,0.12,False,18,10,0
+stroll,aston_martin,rodriguez,Mexico City GP,2026-10-25,17,13.648115,0.0016268542048905573,1380.0,0.0,0.12,False,18,10,0
+lindblad,racing_bulls,rodriguez,Mexico City GP,2026-10-25,17,11.848906,0.14320634995789636,1390.0,11.200000000000001,0.12,False,18,10,0
+albon,williams,interlagos,São Paulo GP,2026-11-08,18,13.284212,0.009792923776217039,1580.0,0.0,0.45,False,22,14,1
+alonso,aston_martin,interlagos,São Paulo GP,2026-11-08,18,8.278171,0.07690238991655855,1700.0,1.4,0.45,False,22,14,1
+antonelli,mercedes,interlagos,São Paulo GP,2026-11-08,18,10.072225,0.17658359768111792,1640.0,10.2,0.45,False,22,14,1
+bearman,haas,interlagos,São Paulo GP,2026-11-08,18,11.692988,0.029313062025397893,1500.0,4.6,0.45,False,22,14,1
+bortoleto,audi,interlagos,São Paulo GP,2026-11-08,18,10.858277,0.07450945815899589,1460.0,0.2,0.45,False,22,14,1
+bottas,cadillac,interlagos,São Paulo GP,2026-11-08,18,11.899437,0.03391942497544738,1480.0,0.0,0.45,False,22,14,1
+colapinto,alpine,interlagos,São Paulo GP,2026-11-08,18,14.575473,0.007440027747849755,1470.0,0.0,0.45,False,22,14,1
+gasly,alpine,interlagos,São Paulo GP,2026-11-08,18,15.235826,0.004535068693233317,1490.0,0.2,0.45,False,22,14,1
+hadjar,red_bull,interlagos,São Paulo GP,2026-11-08,18,9.21388,0.04706314144109485,1510.0,2.4,0.45,False,22,14,1
+hamilton,ferrari,interlagos,São Paulo GP,2026-11-08,18,12.881857,0.017491854287519707,1780.0,4.0,0.45,False,22,14,1
+hulkenberg,audi,interlagos,São Paulo GP,2026-11-08,18,13.944201,0.00630894690308182,1530.0,2.4,0.45,False,22,14,1
+lawson,racing_bulls,interlagos,São Paulo GP,2026-11-08,18,11.377625,0.013809776897717455,1560.0,1.6,0.45,False,22,14,1
+leclerc,ferrari,interlagos,São Paulo GP,2026-11-08,18,7.470127,0.6140439194349628,1800.0,9.8,0.45,False,22,14,1
+max_verstappen,red_bull,interlagos,São Paulo GP,2026-11-08,18,5.9136133,0.9248398267813897,1950.0,21.0,0.45,False,22,14,1
+norris,mclaren,interlagos,São Paulo GP,2026-11-08,18,2.528937,0.900894446654773,1820.0,16.0,0.45,False,22,14,1
+ocon,haas,interlagos,São Paulo GP,2026-11-08,18,10.982104,0.03678174398624712,1520.0,0.8,0.45,False,22,14,1
+perez,cadillac,interlagos,São Paulo GP,2026-11-08,18,12.8332205,0.03666982662677321,1460.0,1.4,0.45,False,22,14,1
+piastri,mclaren,interlagos,São Paulo GP,2026-11-08,18,3.6119292,0.8796340591457016,1780.0,9.6,0.45,False,22,14,1
+russell,mercedes,interlagos,São Paulo GP,2026-11-08,18,2.9223619,0.753812969079985,1760.0,10.4,0.45,False,22,14,1
+sainz,williams,interlagos,São Paulo GP,2026-11-08,18,9.780542,0.08121717112329864,1660.0,5.0,0.45,False,22,14,1
+stroll,aston_martin,interlagos,São Paulo GP,2026-11-08,18,13.495591,0.0020790375435537087,1380.0,0.0,0.45,False,22,14,1
+lindblad,racing_bulls,interlagos,São Paulo GP,2026-11-08,18,12.030803,0.1417449254592781,1390.0,11.200000000000001,0.45,False,22,14,1
+albon,williams,las_vegas,Las Vegas GP,2026-11-21,19,13.458135,0.01179530680791202,1580.0,0.0,0.05,False,12,10,0
+alonso,aston_martin,las_vegas,Las Vegas GP,2026-11-21,19,8.598284,0.11278911409921416,1700.0,1.4,0.05,False,12,10,0
+antonelli,mercedes,las_vegas,Las Vegas GP,2026-11-21,19,9.9813595,0.15152670312733224,1640.0,10.2,0.05,False,12,10,0
+bearman,haas,las_vegas,Las Vegas GP,2026-11-21,19,11.251415,0.02375739852035524,1500.0,4.6,0.05,False,12,10,0
+bortoleto,audi,las_vegas,Las Vegas GP,2026-11-21,19,10.938739,0.0917002559124404,1460.0,0.2,0.05,False,12,10,0
+bottas,cadillac,las_vegas,Las Vegas GP,2026-11-21,19,11.016532,0.041113080052691174,1480.0,0.0,0.05,False,12,10,0
+colapinto,alpine,las_vegas,Las Vegas GP,2026-11-21,19,14.551323,0.006266225433041364,1470.0,0.0,0.05,False,12,10,0
+gasly,alpine,las_vegas,Las Vegas GP,2026-11-21,19,14.743868,0.004340716649244722,1490.0,0.2,0.05,False,12,10,0
+hadjar,red_bull,las_vegas,Las Vegas GP,2026-11-21,19,9.06944,0.04679184886877901,1510.0,2.4,0.05,False,12,10,0
+hamilton,ferrari,las_vegas,Las Vegas GP,2026-11-21,19,12.952376,0.013765867965578474,1780.0,4.0,0.05,False,12,10,0
+hulkenberg,audi,las_vegas,Las Vegas GP,2026-11-21,19,14.187294,0.004923951927798411,1530.0,2.4,0.05,False,12,10,0
+lawson,racing_bulls,las_vegas,Las Vegas GP,2026-11-21,19,12.35611,0.012316146998968679,1560.0,1.6,0.05,False,12,10,0
+leclerc,ferrari,las_vegas,Las Vegas GP,2026-11-21,19,7.8649764,0.48883269378957406,1800.0,9.8,0.05,False,12,10,0
+max_verstappen,red_bull,las_vegas,Las Vegas GP,2026-11-21,19,5.407521,0.9226837768810348,1950.0,21.0,0.05,False,12,10,0
+norris,mclaren,las_vegas,Las Vegas GP,2026-11-21,19,3.273785,0.9080472363207618,1820.0,16.0,0.05,False,12,10,0
+ocon,haas,las_vegas,Las Vegas GP,2026-11-21,19,10.850028,0.04339993658430228,1520.0,0.8,0.05,False,12,10,0
+perez,cadillac,las_vegas,Las Vegas GP,2026-11-21,19,12.714426,0.03218759116080872,1460.0,1.4,0.05,False,12,10,0
+piastri,mclaren,las_vegas,Las Vegas GP,2026-11-21,19,4.3163166,0.8772929574549615,1780.0,9.6,0.05,False,12,10,0
+russell,mercedes,las_vegas,Las Vegas GP,2026-11-21,19,3.3862643,0.7262039752415387,1760.0,10.4,0.05,False,12,10,0
+sainz,williams,las_vegas,Las Vegas GP,2026-11-21,19,9.782418,0.0884266201294228,1660.0,5.0,0.05,False,12,10,0
+stroll,aston_martin,las_vegas,Las Vegas GP,2026-11-21,19,13.544602,0.0014528815616353039,1380.0,0.0,0.05,False,12,10,0
+lindblad,racing_bulls,las_vegas,Las Vegas GP,2026-11-21,19,11.926082,0.13060086551694206,1390.0,11.200000000000001,0.05,False,12,10,0
+albon,williams,losail,Qatar GP,2026-11-29,20,13.328568,0.012783818636024947,1580.0,0.0,0.02,False,26,16,0
+alonso,aston_martin,losail,Qatar GP,2026-11-29,20,9.162927,0.10835500283646515,1700.0,1.4,0.02,False,26,16,0
+antonelli,mercedes,losail,Qatar GP,2026-11-29,20,9.331169,0.19448351196581262,1640.0,10.2,0.02,False,26,16,0
+bearman,haas,losail,Qatar GP,2026-11-29,20,11.54667,0.02492412011104848,1500.0,4.6,0.02,False,26,16,0
+bortoleto,audi,losail,Qatar GP,2026-11-29,20,11.877879,0.0660582783859834,1460.0,0.2,0.02,False,26,16,0
+bottas,cadillac,losail,Qatar GP,2026-11-29,20,12.354528,0.035033829354142954,1480.0,0.0,0.02,False,26,16,0
+colapinto,alpine,losail,Qatar GP,2026-11-29,20,14.70473,0.0064982933399099175,1470.0,0.0,0.02,False,26,16,0
+gasly,alpine,losail,Qatar GP,2026-11-29,20,14.980018,0.005348038122195532,1490.0,0.2,0.02,False,26,16,0
+hadjar,red_bull,losail,Qatar GP,2026-11-29,20,9.8835125,0.04004399348507228,1510.0,2.4,0.02,False,26,16,0
+hamilton,ferrari,losail,Qatar GP,2026-11-29,20,12.506632,0.016557344004541674,1780.0,4.0,0.02,False,26,16,0
+hulkenberg,audi,losail,Qatar GP,2026-11-29,20,14.129853,0.006168484196388744,1530.0,2.4,0.02,False,26,16,0
+lawson,racing_bulls,losail,Qatar GP,2026-11-29,20,12.266493,0.0136333788815061,1560.0,1.6,0.02,False,26,16,0
+leclerc,ferrari,losail,Qatar GP,2026-11-29,20,7.423751,0.5055154513748592,1800.0,9.8,0.02,False,26,16,0
+max_verstappen,red_bull,losail,Qatar GP,2026-11-29,20,5.777615,0.8974671836401662,1950.0,21.0,0.02,False,26,16,0
+norris,mclaren,losail,Qatar GP,2026-11-29,20,2.596822,0.9190679403759154,1820.0,16.0,0.02,False,26,16,0
+ocon,haas,losail,Qatar GP,2026-11-29,20,11.847605,0.03125378206670848,1520.0,0.8,0.02,False,26,16,0
+perez,cadillac,losail,Qatar GP,2026-11-29,20,13.183217,0.02860686429502254,1460.0,1.4,0.02,False,26,16,0
+piastri,mclaren,losail,Qatar GP,2026-11-29,20,4.2202296,0.8932218566073424,1780.0,9.6,0.02,False,26,16,0
+russell,mercedes,losail,Qatar GP,2026-11-29,20,2.472385,0.7814831736130551,1760.0,10.4,0.02,False,26,16,0
+sainz,williams,losail,Qatar GP,2026-11-29,20,9.741421,0.09624870102481523,1660.0,5.0,0.02,False,26,16,0
+stroll,aston_martin,losail,Qatar GP,2026-11-29,20,13.648115,0.0016268542048905573,1380.0,0.0,0.02,False,26,16,0
+lindblad,racing_bulls,losail,Qatar GP,2026-11-29,20,11.848906,0.14320634995789636,1390.0,11.200000000000001,0.02,False,26,16,0
+albon,williams,yas_marina,Abu Dhabi GP,2026-12-06,21,14.516661,0.00952097280604542,1580.0,0.0,0.02,False,28,8,0
+alonso,aston_martin,yas_marina,Abu Dhabi GP,2026-12-06,21,8.784692,0.08072232338423453,1700.0,1.4,0.02,False,28,8,0
+antonelli,mercedes,yas_marina,Abu Dhabi GP,2026-12-06,21,9.526926,0.18560285473562355,1640.0,10.2,0.02,False,28,8,0
+bearman,haas,yas_marina,Abu Dhabi GP,2026-12-06,21,11.623703,0.020838072568209413,1500.0,4.6,0.02,False,28,8,0
+bortoleto,audi,yas_marina,Abu Dhabi GP,2026-12-06,21,11.395468,0.09963100457835193,1460.0,0.2,0.02,False,28,8,0
+bottas,cadillac,yas_marina,Abu Dhabi GP,2026-12-06,21,12.867664,0.03696553576482314,1480.0,0.0,0.02,False,28,8,0
+colapinto,alpine,yas_marina,Abu Dhabi GP,2026-12-06,21,14.829338,0.007146923841473072,1470.0,0.0,0.02,False,28,8,0
+gasly,alpine,yas_marina,Abu Dhabi GP,2026-12-06,21,15.53915,0.00517066167599002,1490.0,0.2,0.02,False,28,8,0
+hadjar,red_bull,yas_marina,Abu Dhabi GP,2026-12-06,21,9.661045,0.03777348167892368,1510.0,2.4,0.02,False,28,8,0
+hamilton,ferrari,yas_marina,Abu Dhabi GP,2026-12-06,21,12.325946,0.015217201010717399,1780.0,4.0,0.02,False,28,8,0
+hulkenberg,audi,yas_marina,Abu Dhabi GP,2026-12-06,21,13.8574295,0.004384938134893848,1530.0,2.4,0.02,False,28,8,0
+lawson,racing_bulls,yas_marina,Abu Dhabi GP,2026-12-06,21,11.942405,0.01225743090115067,1560.0,1.6,0.02,False,28,8,0
+leclerc,ferrari,yas_marina,Abu Dhabi GP,2026-12-06,21,7.248353,0.5309775445062676,1800.0,9.8,0.02,False,28,8,0
+max_verstappen,red_bull,yas_marina,Abu Dhabi GP,2026-12-06,21,4.9102917,0.9296751930667453,1950.0,21.0,0.02,False,28,8,0
+norris,mclaren,yas_marina,Abu Dhabi GP,2026-12-06,21,2.4062057,0.8992382907971124,1820.0,16.0,0.02,False,28,8,0
+ocon,haas,yas_marina,Abu Dhabi GP,2026-12-06,21,11.681383,0.03389543861647057,1520.0,0.8,0.02,False,28,8,0
+perez,cadillac,yas_marina,Abu Dhabi GP,2026-12-06,21,13.84314,0.028722924393991166,1460.0,1.4,0.02,False,28,8,0
+piastri,mclaren,yas_marina,Abu Dhabi GP,2026-12-06,21,3.4785128,0.8721229514693831,1780.0,9.6,0.02,False,28,8,0
+russell,mercedes,yas_marina,Abu Dhabi GP,2026-12-06,21,3.7338898,0.7329541431063259,1760.0,10.4,0.02,False,28,8,0
+sainz,williams,yas_marina,Abu Dhabi GP,2026-12-06,21,10.3118105,0.09730365260824547,1660.0,5.0,0.02,False,28,8,0
+stroll,aston_martin,yas_marina,Abu Dhabi GP,2026-12-06,21,14.0947485,0.0047478963502425985,1380.0,0.0,0.02,False,28,8,0
+lindblad,racing_bulls,yas_marina,Abu Dhabi GP,2026-12-06,21,12.924902,0.12432151695840571,1390.0,11.200000000000001,0.02,False,28,8,0

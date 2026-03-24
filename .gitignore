@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pkl
+data/raw/fastf1_cache/
+data/raw/*.csv
+*.pyc
+.streamlit/secrets.toml
